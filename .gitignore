@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# AWS credentials
+.aws/
+
+# Database and logs
+data/*.db
+*.log
+
+# Private CSV files
+data/*.csv
+!data/sample_events.csv
+
+# Streamlit secrets
+.streamlit/secrets.toml
